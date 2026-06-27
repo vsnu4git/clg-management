@@ -1,0 +1,42 @@
+[
+  {
+    "rollNumber": "CS001",
+    "name": "Arun Kumar",
+    "department": "Computer Science",
+    "dob": "2002-05-14",
+    "course": "B.Tech",
+    "mobileNumber": "9876543210"
+  },
+  {
+    "rollNumber": "EC002",
+    "name": "Priya Sharma",
+    "department": "Electronics",
+    "dob": "2001-11-22",
+    "course": "B.E",
+    "mobileNumber": "9123456780"
+  },
+  {
+    "rollNumber": "ME003",
+    "name": "Rahul Verma",
+    "department": "Mechanical",
+    "dob": "2003-02-10",
+    "course": "Diploma",
+    "mobileNumber": "9988776655"
+  },
+  {
+    "rollNumber": "CE004",
+    "name": "Sneha Reddy",
+    "department": "Civil",
+    "dob": "2002-08-19",
+    "course": "B.Tech",
+    "mobileNumber": "9012345678"
+  },
+  {
+    "rollNumber": "IT005",
+    "name": "Vikram Singh",
+    "department": "Information Technology",
+    "dob": "2001-12-05",
+    "course": "MCA",
+    "mobileNumber": "9090909090"
+  }
+]

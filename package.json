@@ -1,0 +1,22 @@
+{
+  "name": "clg-mng",
+  "version": "1.0.0",
+  "description": "a campus tool",
+  "main": "server.js",
+  "scripts": {
+    "test": "",
+    "start": "npx nodemon server.js"
+  },
+  "keywords": [
+    "college",
+    "student",
+    "canteen",
+    "coffee"
+  ],
+  "author": "vishnu",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
